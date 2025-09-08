@@ -51,8 +51,8 @@ A **real-time people counting system** powered by **Ultralytics YOLO v11** that 
 
 ```bash
 # Clone the repository
-git clone https://github.com/SahiL911999/People-count-entering-exiting-yolo.git
-cd People-count-entering-exiting-yolo
+git clone https://github.com/SahiL911999/People-counting-entering-exiting-yolo.git
+cd People-counting-entering-exiting-yolo
 
 python -m venv myenv
 cd myenv/Scripts
